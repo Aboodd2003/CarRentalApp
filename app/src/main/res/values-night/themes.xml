@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.CarRentalApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/black_main</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/yellow_main</item>
+        <item name="colorOnSecondary">@color/black_main</item>
+        <item name="android:statusBarColor">@color/dark_card</item>
+    </style>
+
+    <style name="Theme.CarRentalApp" parent="Base.Theme.CarRentalApp" />
+
+</resources>
